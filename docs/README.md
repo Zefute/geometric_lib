@@ -29,9 +29,16 @@ python -c "import rectangle; print(rectangle.area(3, 4))"
 
 ### Хеш     Содержимое комита 
 
-### 1b5cfa3 (HEAD -> new_feature_561621) Я исправил ошибку в файле rectangle.py, был исправлена функция расчета периметра
+### 1b5cfa3 Я исправил ошибку в файле rectangle.py, был исправлена функция расчета периметра
 
 ### 0070bf2 create a newfile: triangle.py
 
 ### 40722a8 create a newfile: rectangle.py
 
+### 285475a Add documentation square.py
+
+### 5241519 Add documentation circle.py
+
+### 078d12d Add documentation triangle.py
+
+### 9b2df42 Add documentation rectangle.py
