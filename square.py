@@ -27,5 +27,5 @@ def perimeter(a):
         >>> perimeter(5)
         20
     """
-    
+
     return 4 * a
