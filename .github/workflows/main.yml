@@ -25,4 +25,4 @@ jobs:
       - name: Run unit tests
         env:
           PYTHONPATH: .
-        run: python -m unittest discover -s test -t . -v
+        run: python -m unittest discover . -v
